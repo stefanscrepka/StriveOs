@@ -1,0 +1,17 @@
+{
+  "name": "Lojas Go! Admin",
+  "short_name": "Lojas Go! Admin",
+  "theme_color": "#ffffff",
+  "background_color": "#ffffff",
+  "display": "fullscreen",
+  "Scope": "https://striveos.shop/login/index.php",
+  "start_url": "https://striveos.shop/login/index.php",
+  "icons": [
+    {
+      "src": "https://striveos.shop/login/img/258x258.png",
+      "sizes": "1080x1080",
+      "type": "image/png"
+    } 
+  ],
+  "splash_pages": null
+}
